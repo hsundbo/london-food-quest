@@ -1,0 +1,706 @@
+<!DOCTYPE html><html lang="nb"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#173b34"><title>London Food Quest · Velg dine fem</title><meta name="description" content="50 matopplevelser i London, fem favoritter."><style>
+:root{--cream:#fbf4e6;--paper:#fffaf0;--ink:#233c32;--forest:#163b34;--muted:#6d786f;--pink:#e98d91;--orange:#eea747;--line:#ded5c6;--shadow:0 12px 35px #0c37281b}*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh;line-height:1.45}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #f08e37;outline-offset:4px}a{color:inherit;text-underline-offset:3px}header{background:var(--forest);color:#fff8e8;padding:20px 24px}header .bar{max-width:850px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-family:Georgia,serif;font-size:24px;font-weight:bold;letter-spacing:-.8px}.brand span{color:var(--orange)}.badge{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border:1px solid #ffffff45;padding:7px 10px;border-radius:30px;white-space:nowrap}.shell{max-width:850px;padding:22px 18px 30px;margin:auto}.intro{display:grid;gap:20px;text-align:center;max-width:620px;margin:0 auto}.hero{background:var(--forest);border-radius:28px;overflow:hidden;box-shadow:var(--shadow);position:relative;min-height:190px;display:grid;place-items:center;color:#fff8e8;padding:32px 15px}.hero::before,.hero::after{content:"";position:absolute;width:200px;height:200px;border:1px solid #ffffff42;border-radius:50%;top:-80px;left:-85px}.hero::after{top:auto;left:auto;bottom:-95px;right:-40px}.hero em{font-style:normal;color:var(--orange)}.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:#936824}.hero .eyebrow{color:#f3c778}h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:700;line-height:1.08;margin:0;letter-spacing:-.035em}h1{font-size:clamp(38px,8vw,63px)}h2{font-size:clamp(30px,6vw,41px)}h3{font-size:24px}.intro p{margin:0;color:var(--muted);font-size:17px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.step{border:1px solid var(--line);border-radius:18px;padding:13px 7px;background:#fffaf1;min-width:0}.step b{display:block;font-family:Georgia,serif;font-size:28px;color:var(--forest)}.step span{font-size:13px}.primary,.secondary,.small,.choice{border:0;border-radius:14px;padding:14px 18px;font-weight:750;transition:transform .12s,background .12s}.primary{background:var(--forest);color:#fff9e8;box-shadow:0 5px 0 #08291f}.primary:hover,.choice:hover{transform:translateY(-2px)}.primary:active,.choice:active{transform:translateY(2px)}.secondary{background:#fffaf1;border:1px solid var(--line);color:var(--ink)}.small{padding:9px 13px;color:var(--ink);background:transparent;border:1px solid var(--line);font-size:14px}.minor{font-size:13px;color:var(--muted);margin:8px 0;text-align:center}.progress-row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px}.progress-row strong{font-size:16px}.progress{height:8px;border-radius:99px;background:#e7ded0;overflow:hidden}.progress div{height:100%;background:#dc8750;transition:width .3s}.count-row{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin:9px 0 17px}.card{background:var(--paper);border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}.art{position:relative;min-height:160px;display:grid;place-items:center;overflow:hidden}.art svg{width:100%;height:165px;display:block}.art .pill{position:absolute;top:13px;left:13px;background:#fff8e8e6;border:1px solid #ffffff70;color:var(--ink);font-size:12px;font-weight:800;letter-spacing:.035em;padding:7px 10px;border-radius:20px}.art .index{position:absolute;right:12px;bottom:9px;font-size:12px;color:white;text-shadow:0 0 5px #0009}.body{padding:20px 22px}.kicker{font-size:13px;color:#936824;text-transform:uppercase;font-weight:800;letter-spacing:.08em;margin:0 0 6px}.facts{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}.fact{background:#eee8db;padding:5px 9px;border-radius:8px;font-size:13px;font-weight:650}.fact.price{background:#f7dbae;color:#734817}.desc{font-size:16px;line-height:1.45;margin:10px 0}.links{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;font-weight:650;color:#526f62}.rating{font-size:13px;color:#69766b;margin:9px 0}.choices{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:9px;margin:13px 0}.choice{padding:14px 5px;line-height:1.18;border:1px solid transparent;min-height:58px}.choice span{display:block;font-size:21px;margin-bottom:3px}.no{background:#eadbd3;color:#714b40}.maybe{background:#f6d99e;color:#6a4d16}.yes{background:#b8d6b4;color:#173b34}.controls{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}.controlbar{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}.round-head{margin:18px 0 12px}.round-head p{margin:8px 0;color:var(--muted)}.filter{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0}.filter input{flex:1;min-width:165px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:11px;color:var(--ink)}.filter select{max-width:100%;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:11px;color:var(--ink)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.mini{background:var(--paper);border:1px solid var(--line);border-radius:19px;overflow:hidden;position:relative;display:flex;flex-direction:column}.mini.selected{outline:3px solid #3e8a58}.mini .art{min-height:100px}.mini .art svg{height:105px}.mini .body{padding:12px;flex:1;display:flex;flex-direction:column}.mini h3{font-size:20px;margin-bottom:4px}.mini .desc{font-size:13px;margin:7px 0 10px}.mini .fact{font-size:12px}.mini button{margin-top:auto;padding:10px 6px;border:0;border-radius:11px;background:#eadfc9;color:var(--forest);font-weight:800}.mini.selected button{background:#b8d6b4}.mini .links{margin:8px 0}.sticky{position:sticky;bottom:0;background:var(--cream);padding:12px 0 6px;border-top:1px solid var(--line);z-index:1;display:flex;justify-content:space-between;gap:10px;align-items:center}.sticky .primary:disabled{opacity:.4;cursor:not-allowed;transform:none;box-shadow:none}.result-list{display:grid;gap:12px;list-style:none;padding:0}.result-item{border:1px solid var(--line);border-radius:18px;background:var(--paper);display:flex;gap:14px;align-items:center;padding:12px}.result-item .rank{flex:0 0 44px;font-size:30px;font-family:Georgia;color:#b96a41;text-align:center}.result-item .links{margin-top:10px}.result-item p{margin:6px 0;color:var(--muted)}.result-item .move{margin-left:auto;display:grid;gap:5px}.result-item .move button{font-size:13px;padding:5px 10px}.done{color:var(--forest);font-size:13px;text-align:center}.notice{padding:12px;border-radius:12px;background:#f3e6ca;color:#674a25;font-size:14px}footer{text-align:center;color:var(--muted);font-size:12px;max-width:700px;margin:20px auto 0}.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--forest);color:white;padding:12px 18px;border-radius:18px;z-index:5;box-shadow:var(--shadow)}@media(max-width:400px){.shell{padding:14px 12px}.body{padding:15px}.grid{gap:9px}.mini .body{padding:9px}.mini h3{font-size:18px}.badge{font-size:10px}header{padding:16px 16px}.hero{padding:22px 12px}.art svg{height:150px}}@media(min-width:700px){.card{max-width:650px;margin:auto}.art svg{height:245px}.choices,.controls,.progress-row,.progress,.count-row{max-width:650px;margin-left:auto;margin-right:auto}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.mini .art svg{height:132px}}
+</style></head><body><header><div class="bar"><div class="brand">London <span>Food Quest</span></div><div class="badge">JANUAR 2027</div></div></header><main id="app" class="shell" aria-live="polite"></main><footer>Priser per person i GBP er veiledende, før drikke og service med mindre annet er oppgitt. Vurderinger innhentet 24.–25. desember 2026; — betyr ikke bekreftet. * Eldre Tripadvisor-oversikt. Bilder er originale illustrasjoner, ikke restaurantfoto. Ledige bord og januarmenyer må bekreftes.</footer><script>window.PLACES = [
+  {
+    "name": "Proper Tacos",
+    "area": "Holloway",
+    "cuisine": "Meksikansk",
+    "price": "15–22",
+    "trip": "4,9 · 25",
+    "google": "4,9 · 1 697",
+    "tag": "Streetfood",
+    "desc": "Små boder, håndlagde blå maistortillas og saftige tacos. For den autentiske tacoopplevelsen.",
+    "source": "https://www.theinfatuation.com/london/reviews/proper-tacos",
+    "art": "taco",
+    "id": 1
+  },
+  {
+    "name": "Mexican Seoul",
+    "area": "Bow Wharf",
+    "cuisine": "Fusion",
+    "price": "20–35",
+    "trip": "4,9 · 47",
+    "google": "4,8 · 906",
+    "tag": "Streetfood",
+    "desc": "Koreansk-meksikanske tacos, sprø kyllingvinger og energisk nabolagsstemning.",
+    "source": "https://mexicanseoul.co.uk/",
+    "art": "taco",
+    "id": 2
+  },
+  {
+    "name": "Bustronome London",
+    "area": "Victoria Embankment",
+    "cuisine": "Opplevelse",
+    "price": "80–120",
+    "trip": "4,9 · 956",
+    "google": "4,6 · 642",
+    "tag": "Unik",
+    "desc": "Spis flere retter på en buss med glasstak mens London passerer utenfor.",
+    "source": "https://bustronome.com/en/london/",
+    "art": "bus",
+    "id": 3
+  },
+  {
+    "name": "Ma Petite Jamaica Shoreditch",
+    "area": "Shoreditch",
+    "cuisine": "Karibisk",
+    "price": "25–40",
+    "trip": "4,8 · 52",
+    "google": "4,7 · 828",
+    "tag": "Livlig",
+    "desc": "Jerk chicken, romcocktails og karibisk atmosfære. TheFork 8,9/10 (147).",
+    "source": "https://www.thefork.co.uk/restaurant/ma-petite-jamaica-shoreditch-r755506",
+    "art": "fire",
+    "id": 4
+  },
+  {
+    "name": "Paladar",
+    "area": "Elephant & Castle",
+    "cuisine": "Latinamerikansk",
+    "price": "30–55",
+    "trip": "4,8 · 1 418",
+    "google": "4,7 · 2 115",
+    "tag": "Livlig",
+    "desc": "Kreative småretter fra Latin-Amerika, farger, cocktails og kunst.",
+    "source": "https://www.paladarrestaurant.com/",
+    "art": "taco",
+    "id": 5
+  },
+  {
+    "name": "Tattu Soho",
+    "area": "Soho",
+    "cuisine": "Asiatisk",
+    "price": "40–80",
+    "trip": "4,7 · 2 933",
+    "google": "4,7 · 8 674",
+    "tag": "Wow-interiør",
+    "desc": "En kinesisk-inspirert takrestaurant med dramatiske blomster, lys og kreative retter.",
+    "source": "https://www.squaremeal.co.uk/restaurants/tattu-london_22863",
+    "art": "lantern",
+    "id": 6
+  },
+  {
+    "name": "The Barbary",
+    "area": "Covent Garden",
+    "cuisine": "Nordafrikansk",
+    "price": "35–55",
+    "trip": "4,6 · 755",
+    "google": "4,7 · 2 745",
+    "tag": "Bib Gourmand",
+    "desc": "Sitt tett rundt det åpne kjøkkenet og se maten tilberedes over ild.",
+    "source": "https://guide.michelin.com/gb/en/greater-london/london/restaurant/barbary",
+    "art": "fire",
+    "id": 7
+  },
+  {
+    "name": "Pick & Cheese",
+    "area": "Seven Dials",
+    "cuisine": "Britisk",
+    "price": "20–35",
+    "trip": "4,6 · 213",
+    "google": "4,6 · 980",
+    "tag": "Unik",
+    "desc": "Britiske oster på sushirullebånd. Velg tallerkenene selv!",
+    "source": "https://www.thecheesebar.com/experiences/pick-cheese",
+    "art": "cheese",
+    "id": 8
+  },
+  {
+    "name": "Dishoom King's Cross",
+    "area": "King's Cross",
+    "cuisine": "Indisk",
+    "price": "25–45",
+    "trip": "4,5 · 4 643",
+    "google": "4,8 · 20 572",
+    "tag": "Livlig",
+    "desc": "Stor Bombay-inspirert restaurant i gammel jernbanebygning. Black daal og bacon naan er klassikere.",
+    "source": "https://www.dishoom.com/kings-cross/",
+    "art": "curry",
+    "id": 9
+  },
+  {
+    "name": "Gloria",
+    "area": "Shoreditch",
+    "cuisine": "Italiensk",
+    "price": "30–50",
+    "trip": "4,4 · 2 027",
+    "google": "4,8 · 25 636",
+    "tag": "Wow-interiør",
+    "desc": "Big Mamma på sitt fargerike, Capri-inspirerte vis, med pasta og pizza.",
+    "source": "https://www.bigmammagroup.com/en/trattorias/gloria",
+    "art": "pasta",
+    "id": 10
+  },
+  {
+    "name": "Kricket Soho",
+    "area": "Soho",
+    "cuisine": "Indisk",
+    "price": "25–45",
+    "trip": "4,4 · 659",
+    "google": "4,6 · 3 383",
+    "tag": "Bib Gourmand",
+    "desc": "Moderne indiske småretter og åpent kjøkken; prøv Keralan fried chicken.",
+    "source": "https://guide.michelin.com/gb/en/greater-london/london/restaurant/kricket",
+    "art": "curry",
+    "id": 11
+  },
+  {
+    "name": "Bancone Covent Garden",
+    "area": "Covent Garden",
+    "cuisine": "Italiensk",
+    "price": "25–40",
+    "trip": "4,3 · 859",
+    "google": "4,4 · 4 413",
+    "tag": "Bib Gourmand",
+    "desc": "Håndlaget pasta ved kjøkkenbaren. Silk handkerchiefs er signaturretten.",
+    "source": "https://guide.michelin.com/gb/en/greater-london/london/restaurant/bancone",
+    "art": "pasta",
+    "id": 12
+  },
+  {
+    "name": "Wild Honey St James",
+    "area": "St James's",
+    "cuisine": "Fransk-britisk",
+    "price": "45–100",
+    "trip": "4,3 · 274",
+    "google": "4,4 · 1 086",
+    "tag": "1 Michelin-stjerne",
+    "desc": "Elegant fine dining. Se etter den rimeligere pre-theatre-menyen.",
+    "source": "https://guide.michelin.com/gb/en/greater-london/london/restaurant/wild-honey-st-james",
+    "art": "fine",
+    "id": 13
+  },
+  {
+    "name": "Colonel Saab High Holborn",
+    "area": "Holborn",
+    "cuisine": "Indisk",
+    "price": "35–65",
+    "trip": "4,2 · 389",
+    "google": "4,8 · 7 235",
+    "tag": "Wow-interiør",
+    "desc": "Lysekroner, indisk kunst og regional mat. TheFork 9,2/10 (1 931).",
+    "source": "https://www.thefork.co.uk/restaurant/colonel-saab-high-holborn-r708057",
+    "art": "curry",
+    "id": 14
+  },
+  {
+    "name": "Brasserie Zédel",
+    "area": "Piccadilly",
+    "cuisine": "Fransk",
+    "price": "20–35",
+    "trip": "4,1 · 6 451",
+    "google": "4,5 · 10 502",
+    "tag": "Michelin-anbefalt",
+    "desc": "En enorm art deco-brasserie under bakken, rimelige klassikere og levende musikk.",
+    "source": "https://guide.michelin.com/en/greater-london/london/restaurant/brasserie-zedel",
+    "art": "fine",
+    "id": 15
+  },
+  {
+    "name": "Plaza Khao Gaeng Tottenham Court Road",
+    "area": "Bloomsbury",
+    "cuisine": "Thai",
+    "price": "20–35",
+    "trip": "4,0 · 59",
+    "google": "4,7 · 4 492",
+    "tag": "Bib Gourmand",
+    "desc": "Sørthailandske curryer, neonlys og energien fra en ekte Bangkok-spisested.",
+    "source": "https://plazakhaogaeng.com/tottenham-court-road/",
+    "art": "curry",
+    "id": 16
+  },
+  {
+    "name": "Simpson's in the Strand",
+    "area": "Strand",
+    "cuisine": "Britisk",
+    "price": "45–90",
+    "trip": "4,0 · 112*",
+    "google": "4,5 · 1 148",
+    "tag": "Michelin-anbefalt",
+    "desc": "Historisk London-institusjon med roast beef skåret på tralle; også Romano’s i samme hus.",
+    "source": "https://www.simpsonsinthestrand.co.uk/",
+    "art": "fine",
+    "id": 17
+  },
+  {
+    "name": "Jacuzzi",
+    "area": "Kensington",
+    "cuisine": "Italiensk",
+    "price": "35–65",
+    "trip": "3,7 · 676",
+    "google": "4,8 · 29 225",
+    "tag": "Wow-interiør",
+    "desc": "Big Mamma-palass over fire etasjer. Splittede anmeldelser om pris og service.",
+    "source": "https://www.bigmammagroup.com/en/trattorias/jacuzzi",
+    "art": "pasta",
+    "id": 18
+  },
+  {
+    "name": "El Pastor Soho",
+    "area": "Soho",
+    "cuisine": "Meksikansk",
+    "price": "25–45",
+    "trip": "3,4 · 97",
+    "google": "4,4 · 1 558",
+    "tag": "Livlig",
+    "desc": "Meksikanske tacos og margaritas i Soho. Anmeldelsene er mer blandede enn Google tilsier.",
+    "source": "https://www.tacoselpastor.co.uk/locations/soho/",
+    "art": "taco",
+    "id": 19
+  },
+  {
+    "name": "Kitchen Theory",
+    "area": "Holborn",
+    "cuisine": "Opplevelse",
+    "price": "255",
+    "trip": "—",
+    "google": "4,8 · 125",
+    "tag": "Unik",
+    "desc": "Seks retter med sansevitenskap, lys, lyd og projeksjoner. Event 22. januar, høy pris.",
+    "source": "https://www.designmynight.com/london/whats-on/food-drink/the-multisensory-immersive-dinning-experience",
+    "art": "science",
+    "id": 20
+  },
+  {
+    "name": "Kebab Queen",
+    "area": "Covent Garden",
+    "cuisine": "Opplevelse",
+    "price": "110–130",
+    "trip": "4,8 · 26",
+    "google": "—",
+    "tag": "Unik",
+    "desc": "Smaksmeny spist med hendene direkte fra en oppvarmet disk. Ingen tallerkener.",
+    "source": "https://www.eatlebab.com/kebab-queen",
+    "art": "fine",
+    "id": 21
+  },
+  {
+    "name": "Heard + The Soda Room",
+    "area": "Covent Garden",
+    "cuisine": "Burger",
+    "price": "20–35",
+    "trip": "3,0 · 4",
+    "google": "—",
+    "tag": "Unik",
+    "desc": "Smashburger etterfulgt av en hemmelig dessertbar, hvis det er plass. Nytt sted med få vurderinger.",
+    "source": "https://heardburger.co.uk/thesodaroom",
+    "art": "burger",
+    "id": 22
+  },
+  {
+    "name": "Bacchanalia",
+    "area": "Mayfair",
+    "cuisine": "Middelhavsmat",
+    "price": "36–100",
+    "trip": "4,0 · 798",
+    "google": "—",
+    "tag": "Wow-interiør",
+    "desc": "Et dramatisk romersk fantasipalass med enorme skulpturer. Prøv set-meny ved lunsj.",
+    "source": "https://bacchanalia.co.uk/menus/",
+    "art": "fine",
+    "id": 23
+  },
+  {
+    "name": "The Cheese Barge",
+    "area": "Paddington",
+    "cuisine": "Britisk",
+    "price": "25–40",
+    "trip": "4,2 · 212",
+    "google": "—",
+    "tag": "Unik",
+    "desc": "Britiske oster på en flytende restaurant ved kanalen. Reåpnet i desember.",
+    "source": "https://www.thecheesebar.com/experiences/the-cheese-barge",
+    "art": "cheese",
+    "id": 24
+  },
+  {
+    "name": "Supperclub.tube",
+    "area": "Walthamstow",
+    "cuisine": "Latinamerikansk",
+    "price": "73–85",
+    "trip": "3,9 · 8",
+    "google": "—",
+    "tag": "Unik",
+    "desc": "En flerretters meny i en original gammel Victoria Line-vogn. Tripadvisor utvalg er lite.",
+    "source": "https://supperclub.tube/tasting-menu/",
+    "art": "train",
+    "id": 25
+  },
+  {
+    "name": "Sarastro",
+    "area": "Covent Garden",
+    "cuisine": "Middelhavsmat",
+    "price": "45–60",
+    "trip": "4,1 · 2 804",
+    "google": "—",
+    "tag": "Wow-interiør",
+    "desc": "Middag i teaterkulisser med operabokser og showstemning nær hotellet.",
+    "source": "https://sarastro-restaurant.com/",
+    "art": "theater",
+    "id": 26
+  },
+  {
+    "name": "Dans le Noir?",
+    "area": "Clerkenwell",
+    "cuisine": "Opplevelse",
+    "price": "58–80",
+    "trip": "4,3 · 3 403",
+    "google": "—",
+    "tag": "Unik",
+    "desc": "Spis en overraskelsesmeny i fullstendig mørke. Smak og lukt får hele oppmerksomheten.",
+    "source": "https://london.danslenoir.com/en_GB/set-menus-options-dans-le-noir-london",
+    "art": "dark",
+    "id": 27
+  },
+  {
+    "name": "Tiroler Hut",
+    "area": "Bayswater",
+    "cuisine": "Østerriksk",
+    "price": "25–45",
+    "trip": "4,6 · 16",
+    "google": "—",
+    "tag": "Livlig",
+    "desc": "Østerriksk kjellerkneipe med schnitzel, musikk og kubjeller.",
+    "source": "https://www.tirolerhutrestaurant.co.uk/menus?menu=dinner-menu",
+    "art": "theater",
+    "id": 28
+  },
+  {
+    "name": "Albert's Schloss Soho",
+    "area": "Soho",
+    "cuisine": "Tysk",
+    "price": "20–35",
+    "trip": "4,5 · 292",
+    "google": "—",
+    "tag": "Livlig",
+    "desc": "Alpine ølhall med scene, liveunderholdning, pretzels og schnitzel.",
+    "source": "https://www.albertsschloss.com/",
+    "art": "theater",
+    "id": 29
+  },
+  {
+    "name": "Haidilao Piccadilly",
+    "area": "Piccadilly",
+    "cuisine": "Kinesisk",
+    "price": "30–50",
+    "trip": "4,3 · 134",
+    "google": "—",
+    "tag": "Unik",
+    "desc": "Kok din egen hotpot ved bordet. Nudelshow og en sosial middag.",
+    "source": "https://www.haidilao.com/",
+    "art": "curry",
+    "id": 30
+  },
+  {
+    "name": "Manzi's",
+    "area": "Soho",
+    "cuisine": "Sjømat",
+    "price": "20–45",
+    "trip": "4,2 · 195",
+    "google": "—",
+    "tag": "Wow-interiør",
+    "desc": "Lekent maritimt interiør med havfruer og sjømat. Se set-meny for god pris.",
+    "source": "https://manzis.co.uk/set-menus/",
+    "art": "fish",
+    "id": 31
+  },
+  {
+    "name": "The Palomar",
+    "area": "Soho",
+    "cuisine": "Midtøsten",
+    "price": "35–55",
+    "trip": "4,4 · 1 663",
+    "google": "—",
+    "tag": "Bib Gourmand",
+    "desc": "Jerusalem-inspirert mat, åpent kjøkken og et smilende kaos rundt baren.",
+    "source": "https://thepalomar.co.uk/dinner",
+    "art": "fire",
+    "id": 32
+  },
+  {
+    "name": "The Ninth",
+    "area": "Fitzrovia",
+    "cuisine": "Fransk-middelhav",
+    "price": "45–95",
+    "trip": "4,5 · 776",
+    "google": "—",
+    "tag": "1 Michelin-stjerne",
+    "desc": "Kreative retter og kjent pain perdu. Set-meny er beste budsjettvalg.",
+    "source": "https://guide.michelin.com/gb/en/greater-london/london/restaurant/the-ninth",
+    "art": "fine",
+    "id": 33
+  },
+  {
+    "name": "Cora Pearl",
+    "area": "Covent Garden",
+    "cuisine": "Britisk",
+    "price": "38–60",
+    "trip": "4,6 · 400",
+    "google": "—",
+    "tag": "Michelin-anbefalt",
+    "desc": "Intim, sjarmerende bistro med moderne britiske klassikere.",
+    "source": "https://www.corapearl.co.uk/menus/",
+    "art": "fine",
+    "id": 34
+  },
+  {
+    "name": "Abeno",
+    "area": "Bloomsbury",
+    "cuisine": "Japansk",
+    "price": "25–40",
+    "trip": "4,4 · 590",
+    "google": "—",
+    "tag": "Unik",
+    "desc": "Kokken steker japanske okonomiyaki-pannekaker rett foran deg på bordgrillen.",
+    "source": "https://www.abeno.co.uk/",
+    "art": "fire",
+    "id": 35
+  },
+  {
+    "name": "OMA",
+    "area": "Borough Market",
+    "cuisine": "Gresk",
+    "price": "45–75",
+    "trip": "—",
+    "google": "—",
+    "tag": "1 Michelin-stjerne",
+    "desc": "Noterte råvarer, sjømat og greskinspirerte retter med levende marked rundt.",
+    "source": "https://guide.michelin.com/en/greater-london/london/restaurant/oma-1213973",
+    "art": "fish",
+    "id": 36
+  },
+  {
+    "name": "Kolae",
+    "area": "Borough Market",
+    "cuisine": "Thai",
+    "price": "25–45",
+    "trip": "—",
+    "google": "—",
+    "tag": "Bib Gourmand",
+    "desc": "Sørthailandske grillspyd med intens røyk og kokosmarinader.",
+    "source": "https://guide.michelin.com/gb/en/greater-london/london/restaurant/kolae",
+    "art": "fire",
+    "id": 37
+  },
+  {
+    "name": "AGORA",
+    "area": "Borough Market",
+    "cuisine": "Gresk",
+    "price": "25–40",
+    "trip": "—",
+    "google": "—",
+    "tag": "Bib Gourmand",
+    "desc": "Gresk souvla-bar, kjøtt fra grillspyd og rykende ferskt brød.",
+    "source": "https://www.agora.london/agora-menu",
+    "art": "fire",
+    "id": 38
+  },
+  {
+    "name": "Bouchon Racine",
+    "area": "Farringdon",
+    "cuisine": "Fransk",
+    "price": "45–75",
+    "trip": "4,6 · 147",
+    "google": "—",
+    "tag": "Michelin-anbefalt",
+    "desc": "En liten klassisk fransk bistro over en pub. Rustikke retter og intim atmosfære.",
+    "source": "https://guide.michelin.com/gb/en/greater-london/london/restaurant/bouchon-racine",
+    "art": "fine",
+    "id": 39
+  },
+  {
+    "name": "Barge East",
+    "area": "Hackney Wick",
+    "cuisine": "Britisk",
+    "price": "40–70",
+    "trip": "4,7 · 958",
+    "google": "—",
+    "tag": "Unik",
+    "desc": "Spis sesongbasert mat om bord i en restaurert nederlandsk lekter.",
+    "source": "https://www.bargeeast.com/restaurant-menus",
+    "art": "bus",
+    "id": 40
+  },
+  {
+    "name": "Bambi",
+    "area": "London Fields",
+    "cuisine": "Middelhavsmat",
+    "price": "30–50",
+    "trip": "—",
+    "google": "—",
+    "tag": "Livlig",
+    "desc": "Lyttebar med vinyl, DJ og kreativ mat. Godt valg for musikkelskere.",
+    "source": "https://bambi-bar.com/",
+    "art": "theater",
+    "id": 41
+  },
+  {
+    "name": "The Devonshire",
+    "area": "Soho",
+    "cuisine": "Britisk",
+    "price": "30–55",
+    "trip": "3,8 · 496",
+    "google": "—",
+    "tag": "Livlig",
+    "desc": "Tradisjonell pub med grillkjøkken, Guinness og britiske klassikere. Blandede anmeldelser.",
+    "source": "https://www.devonshiresoho.co.uk/",
+    "art": "fire",
+    "id": 42
+  },
+  {
+    "name": "Sabor",
+    "area": "Mayfair",
+    "cuisine": "Spansk",
+    "price": "45–80",
+    "trip": "4,4 · 499",
+    "google": "—",
+    "tag": "1 Michelin-stjerne",
+    "desc": "Livlig spansk restaurant med åpent kjøkken, tapas og regional mat.",
+    "source": "https://guide.michelin.com/en/greater-london/london/restaurant/sabor",
+    "art": "fire",
+    "id": 43
+  },
+  {
+    "name": "Benihana Covent Garden",
+    "area": "Covent Garden",
+    "cuisine": "Japansk",
+    "price": "35–60",
+    "trip": "4,3 · 157",
+    "google": "—",
+    "tag": "Unik",
+    "desc": "Teppanyaki med bordgrill og kokk som gjør matlagingen til et lite show.",
+    "source": "https://www.benihanainternational.com/locations/covent-garden",
+    "art": "fire",
+    "id": 44
+  },
+  {
+    "name": "The Piano Works Covent Garden",
+    "area": "Covent Garden",
+    "cuisine": "Opplevelse",
+    "price": "35–60",
+    "trip": "3,9 · 540",
+    "google": "—",
+    "tag": "Livlig",
+    "desc": "Liveband spiller låtene gjestene ønsker, og dere spiser og synger. Maten er ikke hovedattraksjonen.",
+    "source": "https://www.pianoworks.bar/",
+    "art": "theater",
+    "id": 45
+  },
+  {
+    "name": "Cometa",
+    "area": "Fitzrovia",
+    "cuisine": "Meksikansk",
+    "price": "40–70",
+    "trip": "—",
+    "google": "—",
+    "tag": "Michelin-anbefalt",
+    "desc": "Meksikansk sjømat, spennende smaker og en mer elegant taco-/dateopplevelse.",
+    "source": "https://guide.michelin.com/us/en/greater-london/london/restaurant/cometa?millesime=km572e",
+    "art": "fish",
+    "id": 46
+  },
+  {
+    "name": "Science Afternoon Tea at The Ampersand",
+    "area": "South Kensington",
+    "cuisine": "Britisk",
+    "price": "60–70",
+    "trip": "—",
+    "google": "4,4 · 378",
+    "tag": "Unik",
+    "desc": "Spis små vitenskapelige kunstverk med te, perfekt før en forestilling i området.",
+    "source": "https://ampersandhotel.com/eat-drink/the-drawing-rooms/science-afternoon-tea/",
+    "art": "science",
+    "id": 47
+  },
+  {
+    "name": "Lucia's",
+    "area": "Hackney Wick",
+    "cuisine": "Meksikansk",
+    "price": "25–45",
+    "trip": "—",
+    "google": "4,7 · 483",
+    "tag": "Livlig",
+    "desc": "Tacos fra åpen ild, meksikanske smaker og avslappet øst-London-stemning.",
+    "source": "https://www.visitlondon.com/things-to-do/place/51197049-lucia-s",
+    "art": "taco",
+    "id": 48
+  },
+  {
+    "name": "Faulty Towers Dining Experience",
+    "area": "Bloomsbury",
+    "cuisine": "Opplevelse",
+    "price": "65–90",
+    "trip": "—",
+    "google": "—",
+    "tag": "Unik",
+    "desc": "Improvisert komedie rundt en tre-retters middag. Fredag 22. januar er en aktuell kveld.",
+    "source": "https://www.faultytowersdining.com/",
+    "art": "theater",
+    "id": 49
+  },
+  {
+    "name": "Punk Royale",
+    "area": "Mayfair",
+    "cuisine": "Opplevelse",
+    "price": "220",
+    "trip": "—",
+    "google": "—",
+    "tag": "Unik",
+    "desc": "Ekstrem, leken smaksmeny med klubblys, røykeffekter og drikkepakke. Telefonene legges bort.",
+    "source": "https://punkroyale.com/en/london/",
+    "art": "science",
+    "id": 50
+  }
+];
+</script><script>
+const places=window.PLACES, byId=id=>places.find(x=>x.id===id), key="london-food-quest-v1";
+const defaultState=()=>({view:'intro',order:places.map(x=>x.id),pos:0,votes:{},top:[],filter:'candidates',query:''});
+let st=defaultState();
+try{let saved=JSON.parse(localStorage.getItem(key));if(saved&&saved.order?.length===50)st={...st,...saved}}catch{}
+const linkHash=new URLSearchParams(location.hash.slice(1));if(linkHash.get('top')){const ids=[...new Set(linkHash.get('top').split(',').map(Number).filter(x=>byId(x)))];if(ids.length===5){st.top=ids;st.view='result';}}
+const app=document.getElementById('app');const h=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function persist(){try{localStorage.setItem(key,JSON.stringify(st))}catch{}}
+function maps(p){return 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(p.name+' '+p.area+' London')}
+const colors={taco:['#a83d41','#efb969','#e6ca72'],curry:['#b55b2e','#e4a53e','#fbe5ae'],pasta:['#7b3434','#e6ab71','#ffdc79'],fire:['#40444a','#e68e44','#f6c25e'],fine:['#34514a','#d9a561','#fff1bc'],cheese:['#527d6a','#edc56b','#fff0a1'],science:['#453b72','#e18dbd','#a5d1cb'],bus:['#8e4138','#e4b56e','#eee4d4'],train:['#314f7a','#e89581','#ead9bc'],burger:['#934448','#eabe70','#e9e2cc'],theater:['#792d4c','#e9a46e','#ffe1a0'],dark:['#242934','#777497','#eac284'],fish:['#2b5f69','#e6a675','#dadbb3']};
+function art(p,mini=false){let [bg,a,b]=colors[p.art]||colors.fine;let core='';
+const plate='<ellipse cx="200" cy="95" rx="83" ry="43" fill="#f8e9cc" opacity=".95"/><ellipse cx="200" cy="95" rx="67" ry="34" fill="none" stroke="'+a+'" stroke-width="2"/>';
+if(p.art==='taco')core=plate+'<g transform="rotate(-12 200 94)"><path d="M143 104 Q148 50 200 49 Q252 51 257 104Z" fill="'+b+'" stroke="#78422b" stroke-width="3"/><path d="M150 91 Q159 74 173 86 T198 80 T221 81 T250 92" fill="none" stroke="#5d914f" stroke-width="12"/><path d="M158 97 L178 88 M188 99l14-15m15 15 17-15" stroke="#9a3f32" stroke-width="9" stroke-linecap="round"/><path d="M144 104 Q200 118 256 104" fill="#dfa349" stroke="#78422b" stroke-width="3"/></g>';
+else if(p.art==='pasta')core=plate+'<g fill="none" stroke="'+b+'" stroke-width="7" stroke-linecap="round">'+[0,1,2,3,4,5].map(i=>'<path d="M155 '+(71+i*8)+' Q188 '+(50+i*8)+' 215 '+(77+i*6)+' T248 '+(77+i*7)+'"/>').join('')+'</g><circle cx="205" cy="86" r="10" fill="#b45a39"/><path d="M195 72q-20-19-27 4q17 10 27-4" fill="#457e55"/>';
+else if(p.art==='bus'||p.art==='train')core='<rect x="88" y="48" width="224" height="83" rx="15" fill="'+a+'" stroke="#f5e3c7" stroke-width="4"/><path d="M107 67 H293 V99 H107Z" fill="'+b+'"/>'+[115,153,191,229,267].map(x=>'<rect x="'+x+'" y="70" width="25" height="25" rx="3" fill="'+bg+'"/>').join('')+'<path d="M101 111 H300" stroke="#fff2cc" stroke-width="6"/><circle cx="125" cy="132" r="13" fill="#292c2b"/><circle cx="275" cy="132" r="13" fill="#292c2b"/><path d="M70 147 H328" stroke="#f5e3c7" stroke-width="3" stroke-dasharray="10 9"/>';
+else if(p.art==='cheese')core=plate+'<path d="M147 115 L160 67 L252 86 L250 115 Z" fill="'+a+'" stroke="#825b32" stroke-width="3"/><path d="M160 67 L210 45 L252 86Z" fill="'+b+'"/><g fill="#b88345"><circle cx="177" cy="96" r="7"/><circle cx="221" cy="105" r="5"/><circle cx="208" cy="63" r="4"/></g>';
+else if(p.art==='theater')core='<path d="M69 24 Q134 21 129 147 L70 147Z M331 24 Q266 21 271 147 L330 147Z" fill="'+a+'"/><path d="M102 24 Q126 52 103 80 M298 24 Q274 52 297 80" stroke="'+b+'" stroke-width="5" fill="none"/><circle cx="200" cy="77" r="44" fill="#f5dca0" opacity=".8"/><path d="M175 108 Q200 87 225 108 L235 121 H165Z" fill="'+bg+'"/><path d="M180 77Q200 90 220 77" stroke="'+bg+'" stroke-width="4" fill="none"/><path d="M183 60 L190 66 M210 66 L217 60" stroke="'+bg+'" stroke-width="4"/>';
+else if(p.art==='science')core='<ellipse cx="200" cy="116" rx="86" ry="18" fill="#fff3d8" opacity=".6"/><path d="M175 42H225M187 43V83L155 119Q151 130 168 132H232Q249 130 245 119L213 83V43" fill="'+b+'" stroke="#f7e7c2" stroke-width="4"/><path d="M166 114Q200 102 234 114L245 129H155Z" fill="'+a+'"/><circle cx="192" cy="96" r="6" fill="#fff5e7"/><circle cx="224" cy="74" r="5" fill="'+a+'"/><circle cx="161" cy="66" r="4" fill="'+b+'"/>';
+else if(p.art==='fire')core='<path d="M93 135H307" stroke="#efe4ce" stroke-width="8" stroke-linecap="round"/><path d="M147 128Q133 105 163 85Q155 113 182 97Q165 63 200 40Q192 80 215 87Q233 62 245 75Q235 101 254 108Q272 116 250 130Z" fill="'+a+'"/><path d="M186 128Q177 111 203 91Q195 114 216 111Q232 111 226 128Z" fill="'+b+'"/><g stroke="#e9d6ad" stroke-width="4"><path d="M123 52L282 91"/><path d="M122 74L280 113"/></g><g fill="#b96239" stroke="#753c2d" stroke-width="2">'+[0,1,2,3].map(i=>'<rect x="'+(146+i*31)+'" y="'+(47+i*8)+'" width="27" height="20" rx="5" transform="rotate(14 '+(159+i*31)+' '+(57+i*8)+')"/>').join('')+'</g>';
+else if(p.art==='fish')core=plate+'<path d="M151 94 Q188 50 245 94 Q188 136 151 94 L128 75V114Z" fill="'+a+'" stroke="#8d634c" stroke-width="2"/><circle cx="228" cy="90" r="3" fill="#23453e"/><path d="M186 81q18 14 0 28m15-31q18 16 0 31" stroke="#f5d0a3" stroke-width="3" fill="none"/><circle cx="250" cy="115" r="13" fill="'+b+'"/>';
+else if(p.art==='burger')core=plate+'<path d="M144 83Q151 49 200 50Q250 49 256 83Z" fill="'+a+'"/><path d="M144 89H256" stroke="#6f8b4a" stroke-width="10"/><path d="M145 99H255" stroke="#6e3c30" stroke-width="14"/><path d="M148 110H252 Q247 126 200 126Q154 126 148 110Z" fill="'+a+'"/><path d="M155 92L188 99L221 92L248 97" stroke="'+b+'" stroke-width="8" fill="none"/>';
+else if(p.art==='dark')core='<ellipse cx="200" cy="102" rx="80" ry="39" fill="'+a+'" opacity=".6"/><ellipse cx="200" cy="102" rx="64" ry="30" fill="none" stroke="'+b+'" stroke-dasharray="3 6"/><circle cx="200" cy="66" r="18" fill="'+b+'" opacity=".7"/><path d="M189 66 Q200 52 211 66Q200 80 189 66Z" fill="'+bg+'"/>';
+else if(p.art==='curry')core='<ellipse cx="200" cy="102" rx="78" ry="46" fill="'+b+'"/><ellipse cx="200" cy="93" rx="67" ry="30" fill="'+a+'" stroke="#6a3b28" stroke-width="3"/><g fill="#d87f39"><circle cx="169" cy="87" r="10"/><circle cx="203" cy="104" r="12"/><circle cx="233" cy="89" r="10"/></g><path d="M173 44q-17 20 0 34m25-37q-17 20 0 34m24-38q-17 20 0 34" fill="none" stroke="#fff0d2" stroke-width="3" opacity=".8"/><path d="M185 90q15-21 27-6q-14 17-27 6" fill="#507d48"/>';
+else core=plate+'<circle cx="193" cy="94" r="24" fill="'+a+'"/><path d="M172 103Q193 73 218 101" fill="none" stroke="#855344" stroke-width="5"/><path d="M187 85q-16-18-25 2q15 8 25-2M210 92q15-17 25-3q-12 13-25 3" fill="#587b53"/><circle cx="225" cy="110" r="5" fill="'+b+'"/>';
+return '<svg role="img" aria-label="Illustrasjon av '+h(p.cuisine)+'" viewBox="0 0 400 170" preserveAspectRatio="xMidYMid slice"><rect width="400" height="170" fill="'+bg+'"/><g stroke="'+b+'" stroke-width="1" opacity=".26"><circle cx="200" cy="85" r="74"/><circle cx="200" cy="85" r="90"/><path d="M22 23H378V147H22Z" fill="none"/><path d="M36 45L70 45M330 125L364 125M42 120L60 138M340 32L358 50" stroke-width="3"/></g><circle cx="200" cy="85" r="69" fill="'+bg+'" stroke="'+b+'" stroke-dasharray="1 12" opacity=".6"/>'+core+'</svg>'}
+function artBox(p,mini=false){return '<div class="art">'+art(p,mini)+'<span class="pill">'+h(p.tag)+'</span></div>'}
+function ratings(p){return '<div class="rating">Google: <b>'+h(p.google)+'</b> &nbsp; · &nbsp; Tripadvisor: <b>'+h(p.trip)+'</b></div>'}
+function facts(p){return '<div class="facts"><span class="fact price">£'+h(p.price)+'</span><span class="fact">'+h(p.cuisine)+'</span></div>'}
+function links(p){return '<div class="links"><a target="_blank" rel="noopener" href="'+h(p.source)+'">Meny / mer info</a><a target="_blank" rel="noopener" href="'+maps(p)+'">Kart og bilder</a></div>'}
+function shuffle(arr){for(let i=arr.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[arr[i],arr[j]]=[arr[j],arr[i]]}return arr}
+function start(){st.order=shuffle(places.map(x=>x.id));st.view='round';st.pos=0;st.top=[];st.votes={};render(true)}
+function vote(v){if(st.view!=='round')return;st.votes[st.order[st.pos]]=v;st.pos++;if(st.pos>=places.length){st.view='shortlist';st.filter='candidates'}render(true)}
+function undo(){if(st.pos>0){st.pos--;delete st.votes[st.order[st.pos]];st.view='round';render(true)}}
+function browse(){st.view='shortlist';st.filter='all';render(true)}
+function toggle(id){if(st.top.includes(id)){st.top=st.top.filter(x=>x!==id)}else if(st.top.length<5){st.top.push(id)}else{toast('Du kan velge maks fem. Fjern én først.');return;}render(false)}
+function reset(){if(confirm('Vil du starte helt på nytt? Valgene dine slettes på denne enheten.')){st=defaultState();history.replaceState(null,'',location.pathname+location.search);render(true)}}
+function toast(t){let e=document.createElement('div');e.className='toast';e.textContent=t;document.body.append(e);setTimeout(()=>e.remove(),3000)}
+function render(scroll=false){persist();if(st.view==='intro')app.innerHTML='<section class="intro"><div class="hero"><div><div class="eyebrow">En kulinarisk oppdagelsesreise</div><h1>50 smaker.<br><em>5 favoritter.</em></h1></div></div><p>Hva frister mest på Londonturen? Bla gjennom 50 håndplukkede matopplevelser, fra tacos i en markedshall til spektakulær middag.</p><div class="steps"><div class="step"><b>50</b><span>kort å utforske</span></div><div class="step"><b>♥</b><span>ja, kanskje, nei</span></div><div class="step"><b>5</b><span>finalefavoritter</span></div></div><button class="primary" onclick="start()">Start matjakten</button><button class="secondary" onclick="browse()">Se alle med én gang</button><p class="minor">Ca. 5–8 minutter. Valgene lagres automatisk på denne enheten. Du kan dele topp fem etterpå.</p></section>';
+else if(st.view==='round'){if(st.pos>=50){st.view='shortlist';return render(scroll)}const p=byId(st.order[st.pos]),ct=v=>Object.values(st.votes).filter(x=>x===v).length;app.innerHTML='<div class="progress-row"><strong>Runde 1 · Magefølelsen</strong><span>'+ (st.pos+1)+' / 50</span></div><div class="progress"><div style="width:'+st.pos*2+'%"></div></div><div class="count-row"><span>♥ '+ct('yes')+' ja</span><span>~ '+ct('maybe')+' kanskje</span><span>'+ct('no')+' nei</span></div><article class="card">'+artBox(p)+'<div class="body"><div class="kicker">'+h(p.area)+'</div><h2>'+h(p.name)+'</h2>'+facts(p)+'<p class="desc">'+h(p.desc)+'</p>'+ratings(p)+links(p)+'</div></article><div class="choices"><button class="choice no" onclick="vote(\'no\')"><span>×</span>Nei</button><button class="choice maybe" onclick="vote(\'maybe\')"><span>~</span>Kanskje</button><button class="choice yes" onclick="vote(\'yes\')"><span>♥</span>Ja!</button></div><div class="controls"><button class="small" onclick="undo()" '+(st.pos===0?'disabled':'')+'>Angre siste</button><button class="small" onclick="st.view=\'shortlist\';st.filter=\'candidates\';render(true)">Gå til finalen</button></div>'}
+else if(st.view==='shortlist'){let candidate=places.filter(p=>st.votes[p.id]!=='no'&&(st.votes[p.id]||st.top.includes(p.id)));let list=(st.filter==='all'?places:candidate).slice().sort((a,b)=>(st.top.includes(b.id)?3:st.votes[b.id]==='yes'?2:st.votes[b.id]==='maybe'?1:0)-(st.top.includes(a.id)?3:st.votes[a.id]==='yes'?2:st.votes[a.id]==='maybe'?1:0));let q=st.query.toLowerCase().trim();if(q)list=list.filter(p=>(p.name+' '+p.area+' '+p.cuisine+' '+p.tag+' '+p.desc).toLowerCase().includes(q));app.innerHTML='<div class="round-head"><div class="eyebrow">Runde 2 · Finalen</div><h2>Hvilke fem skal med?</h2><p>Trykk på fem du helst vil besøke. Du kan også gå tilbake til de andre kortene.</p></div><div class="filter"><input id="search" placeholder="Søk navn, mat, område..." aria-label="Søk restauranter" value="'+h(st.query)+'"><select id="filt" aria-label="Vis kandidater"><option value="candidates" '+(st.filter==='candidates'?'selected':'')+'>Ja og kanskje ('+candidate.length+')</option><option value="all" '+(st.filter==='all'?'selected':'')+'>Alle 50</option></select></div><div id="card-grid" class="grid">'+list.map(p=>'<article class="mini '+(st.top.includes(p.id)?'selected':'')+'">'+artBox(p,true)+'<div class="body"><div class="kicker">'+h(p.area)+'</div><h3>'+h(p.name)+'</h3>'+facts(p)+'<p class="desc">'+h(p.desc)+'</p>'+ratings(p)+links(p)+'<button onclick="toggle('+p.id+')" aria-pressed="'+st.top.includes(p.id)+'">'+(st.top.includes(p.id)?'♥ Valgt':'Velg favoritt')+'</button></div></article>').join('')+(list.length?'':'<p class="notice">Ingen kandidater her ennå. Velg «Alle 50» eller endre søket.</p>')+'</div><div class="sticky"><strong>'+st.top.length+' / 5 valgt</strong><button class="primary" onclick="finish()" '+(st.top.length!==5?'disabled':'')+'>Se min topp 5</button></div><div class="controls"><button class="small" onclick="if(st.pos<50){st.view=\'round\';render(true)}else{undo()}">Tilbake til kort</button><button class="small" onclick="reset()">Start på nytt</button></div>';document.getElementById('filt').onchange=e=>{st.filter=e.target.value;render()};document.getElementById('search').oninput=e=>{st.query=e.target.value;let i=e.target.selectionStart;render();let n=document.getElementById('search');n.focus();n.setSelectionRange(i,i)}}
+else if(st.view==='result'){app.innerHTML='<div class="hero" style="min-height:150px;text-align:center"><div><div class="eyebrow">Vi har en shortlist!</div><h1 style="font-size:44px">Mine <em>topp 5</em></h1></div></div><p class="minor">Flytt favorittene om du vil rangere dem.</p><ol class="result-list">'+st.top.map((id,i)=>{const p=byId(id);return '<li class="result-item"><div class="rank">'+(i+1)+'</div><div><h3>'+h(p.name)+'</h3><p>'+h(p.area)+' · £'+h(p.price)+'</p>'+links(p)+'</div><div class="move"><button class="small" aria-label="Flytt opp" onclick="move('+i+',-1)" '+(i===0?'disabled':'')+'>Opp</button><button class="small" aria-label="Flytt ned" onclick="move('+i+',1)" '+(i===4?'disabled':'')+'>Ned</button></div></li>'}).join('')+'</ol><div class="controlbar"><button class="primary" onclick="share()">Del min topp 5</button><button class="secondary" onclick="copyResult()">Kopier liste</button><button class="secondary" onclick="downloadResult()">Last ned</button></div><div class="controls"><button class="small" onclick="st.view=\'shortlist\';st.filter=\'all\';render(true)">Endre valg</button><button class="small" onclick="reset()">Spill igjen</button></div><p class="done">Deling krever ingen konto. Valgene sendes ikke til noen før du selv deler dem.</p>';}
+if(scroll)window.scrollTo({top:0,behavior:'instant'})}
+function finish(){if(st.top.length===5){st.view='result';render(true)}}
+function move(i,d){let j=i+d;if(j<0||j>=st.top.length)return;[st.top[i],st.top[j]]=[st.top[j],st.top[i]];render()}
+function resultText(){return 'Mine 5 matopplevelser i London 🇬🇧\n\n'+st.top.map((id,i)=>{let p=byId(id);return (i+1)+'. '+p.name+' (£'+p.price+')\n'+maps(p)}).join('\n\n')}
+function shareURL(){let u=new URL(location.href);u.hash='top='+st.top.join(',');return u.href}
+async function copyText(t){try{await navigator.clipboard.writeText(t)}catch{let e=document.createElement('textarea');e.value=t;document.body.append(e);e.select();document.execCommand('copy');e.remove()}toast('Kopiert!')}
+function copyResult(){copyText(resultText())}
+async function share(){let t=resultText();if(/^https?:/.test(location.protocol))t+='\n\nSe resultatet: '+shareURL();if(navigator.share){try{await navigator.share({title:'Mine topp 5 i London',text:t});return}catch(e){if(e.name==='AbortError')return}}copyText(t)}
+function downloadResult(){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([resultText()],{type:'text/plain;charset=utf-8'}));a.download='London-topp-5.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+document.addEventListener('keydown',e=>{if(st.view!=='round'||e.target.matches('input,button,a,select'))return;if(e.key==='1')vote('no');if(e.key==='2')vote('maybe');if(e.key==='3')vote('yes')});render();
+</script></body></html>
